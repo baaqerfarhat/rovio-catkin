@@ -1,0 +1,8 @@
+prefix=/home/baaqer/rovio-catkin-ws/devel/.private/rovio
+
+Name: lightweight_filtering
+Description: Description of lightweight_filtering
+Version: 0.0.9
+Cflags: -I/home/baaqer/rovio-catkin-ws/src/rovio/lightweight_filtering/include -I/home/baaqer/rovio-catkin-ws/devel/include -I/usr/include/eigen3
+Libs: -L${prefix}/lib 
+Requires: 

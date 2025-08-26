@@ -1,0 +1,1 @@
+/home/baaqer/rovio-catkin-ws/devel/.private/rovio/share/roseus/ros/rovio/manifest.l

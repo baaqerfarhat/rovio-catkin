@@ -1,0 +1,1 @@
+/home/baaqer/rovio-catkin-ws/devel/.private/rovio/share/common-lisp/ros/rovio/srv/rovio-srv.asd

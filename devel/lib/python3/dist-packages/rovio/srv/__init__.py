@@ -1,0 +1,1 @@
+/home/baaqer/rovio-catkin-ws/devel/.private/rovio/lib/python3/dist-packages/rovio/srv/__init__.py

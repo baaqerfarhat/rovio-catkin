@@ -1,0 +1,1 @@
+/home/baaqer/rovio-catkin-ws/devel/.private/rovio/share/lightweight_filtering/cmake/lightweight_filteringConfig.cmake

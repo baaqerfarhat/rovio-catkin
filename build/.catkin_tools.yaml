@@ -1,0 +1,6 @@
+devel_space: /home/baaqer/rovio-catkin-ws/devel
+install: false
+install_space: /home/baaqer/rovio-catkin-ws/install
+profile: default
+source_space: /home/baaqer/rovio-catkin-ws/src
+workspace: /home/baaqer/rovio-catkin-ws
