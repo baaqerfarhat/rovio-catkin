@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch>
+  <!--
+    ROVIO monocular on laptop, subscribing to Jetson-bridged topics.
+    Assumes:
+      /camera_image  : sensor_msgs/Image (raw)   [ROS1]
+      /sc4/Imu       : sensor_msgs/Imu           [ROS1]
+    If your camera is publishing CompressedImage, see the optional republisher block below.
+  -->
+
+  <!-- =========================
+       ROVIO node (monocular)
+       ========================= -->
+  <node pkg="rovio" type="rovio_node" name="rovio" output="screen">
+
+    <!-- Use your configs -->
+    <param name="filter_config"   value="$(find rovio)/cfg/rovio.info"/>
+    <param name="camera0_config"  value="/home/baaqer/rovio-catkin-ws/src/rovio/cfg/cam0.yaml"/>
+
+    <!-- Monocular: disable / ignore camera1 -->
+    <param name="useCamera1" value="false"/>
+
+    <!-- Remap ROVIO's expected inputs to your topic names -->
+    <!-- Many ROVIO builds expect /cam0/image_raw and /imu0 -->
+    <remap from="/cam0/image_raw" to="/camera_image"/>
+    <remap from="/imu0"           to="/sc4/Imu"/>
+
+  </node>
+
+  <!-- =========================
+       RViz
+       ========================= -->
+  <!-- If you have a custom rviz config, replace args below with: -d /path/to/your.rviz -->
+  <node pkg="rviz" type="rviz" name="rviz" args="" output="screen"/>
+
+  <!-- =========================
+       OPTIONAL: if your camera is CompressedImage
+       Uncomment this block to republish to raw, then change the remap above to /camera_image_raw
+       =========================
+  <node pkg="image_transport" type="republish" name="cam_republish" output="screen" required="false"
+        args="compressed in:=/camera_image raw out:=/camera_image_raw"/>
+  -->
+</launch>

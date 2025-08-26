@@ -1,0 +1,20 @@
+###### Camera Calibration File For Cam 0 (Custom Intrinsics) ######
+image_width: 640
+image_height: 480
+camera_name: cam0
+camera_matrix:
+  rows: 3
+  cols: 3
+  data: [649.9189642, 0.0, 303.07651977,
+         0.0, 649.51581733, 212.24471029,
+         0.0, 0.0, 1.0]
+distortion_model: equidistant
+distortion_coefficients:
+  rows: 1
+  cols: 4
+  data: [0.01620767, -0.51340753, 3.20016635, -5.63195193]
+
+###### Notes ######
+# This follows the same schema as the Euroc cam0.yaml.
+# ROVIO reads camera_matrix and distortion_coefficients directly.
+# Only width, height, intrinsics, and distortion values have been changed.

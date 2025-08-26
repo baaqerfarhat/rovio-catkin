@@ -1,0 +1,9 @@
+build/
+devel/
+logs/
+*.swp
+*.user
+*.log
+*.bag
+*.pyc
+__pycache__/
